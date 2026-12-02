@@ -1,0 +1,221 @@
+Student_ID,Student_Name,Course,Category,Batch,Instructor,Enrollment_Date,Fee_PKR,Discount_PKR,Paid_Amount_PKR,Payment_Status,Attendance_Pct,Assessment_Score,Completion_Status,Certification_Status,Lead_Source
+CRV-RWP-1033,Maryam Qureshi,AWS Solutions Architect,Cloud & DevOps,Evening,Haris Awan,2025-10-01,45000,0,45000,Paid,90.0,75.6,Completed,Certified,Referral
+CRV-RWP-1183,Umer Siddiqui,DevOps Engineering (Docker & K8s),Cloud & DevOps,Morning,Haris Awan,2025-10-03,60000,5000,55000,Paid,78.4,67.9,Completed,Certified,Walk-in
+CRV-RWP-1053,Mahnoor Awan,SOC Analyst & Incident Response,Cyber Security,Morning,Syed Zeeshan Ali,2025-10-08,52000,2000,50000,Paid,77.3,74.6,Completed,Not Attempted,Referral
+CRV-RWP-1014,Kamran Raza,SOC Analyst & Incident Response,Cyber Security,Morning,Syed Zeeshan Ali,2025-10-11,52000,2000,50000,Paid,77.6,85.8,Completed,Certified,Website
+CRV-RWP-1114,Rizwan Chaudhry,Linux RHCSA,Networking,Morning,Engr. Kamran Abbasi,2025-10-15,32000,0,32000,Paid,83.7,69.8,Completed,Certified,Website
+CRV-RWP-1077,Saad Raza,CCNA (200-301),Networking,Evening,Engr. Kamran Abbasi,2025-10-18,35000,2000,33000,Paid,82.8,89.7,Completed,Certified,Facebook/Instagram
+CRV-RWP-1151,Bilal Qureshi,Linux RHCSA,Networking,Weekend,Engr. Kamran Abbasi,2025-10-19,32000,5000,27000,Paid,97.5,96.8,Completed,Not Attempted,Website
+CRV-RWP-1028,Talha Satti,Cyber Security & Ethical Hacking,Cyber Security,Morning,Syed Zeeshan Ali,2025-10-20,48000,3500,44500,Paid,86.6,75.1,Completed,Exam Scheduled,Facebook/Instagram
+CRV-RWP-1217,Fatima Ahmed,CCNP Enterprise,Networking,Morning,Engr. Tariq Mehmood,2025-10-21,55000,5000,33000,Partial,40.0,48.5,Dropped,N/A,Walk-in
+CRV-RWP-1178,Nida Javed,DevOps Engineering (Docker & K8s),Cloud & DevOps,Weekend,Haris Awan,2025-10-22,60000,0,43000,Partial,49.8,33.9,Dropped,N/A,Referral
+CRV-RWP-1072,Hassan Mehmood,Cyber Security & Ethical Hacking,Cyber Security,Weekend,Usama Qureshi,2025-10-24,48000,0,48000,Paid,85.9,73.1,Completed,Certified,Referral
+CRV-RWP-1056,Kamran Awan,Linux RHCSA,Networking,Evening,Engr. Kamran Abbasi,2025-10-31,32000,2000,12500,Partial,80.8,72.0,Completed,Certified,Facebook/Instagram
+CRV-RWP-1165,Umer Sheikh,SOC Analyst & Incident Response,Cyber Security,Morning,Syed Zeeshan Ali,2025-11-01,52000,2000,50000,Paid,80.0,87.4,Completed,Certified,Facebook/Instagram
+CRV-RWP-1163,Ali Khan,Linux RHCSA,Networking,Morning,Engr. Kamran Abbasi,2025-11-04,32000,0,32000,Paid,92.2,66.6,Completed,Exam Scheduled,Walk-in
+CRV-RWP-1020,Hira Khan,MERN Stack Web Development,Software & Data,Weekend,Faisal Raza,2025-11-05,42000,2000,40000,Paid,78.8,94.4,Completed,Certified,Referral
+CRV-RWP-1029,Usman Abbasi,Linux RHCSA,Networking,Morning,Engr. Kamran Abbasi,2025-11-05,32000,5000,27000,Paid,85.2,97.4,Completed,Certified,University Seminar
+CRV-RWP-1012,Khadija Chaudhry,CCNA (200-301),Networking,Weekend,Engr. Tariq Mehmood,2025-11-10,35000,0,35000,Paid,93.5,90.3,Completed,Certified,Walk-in
+CRV-RWP-1115,Sadia Tariq,Python & Data Science,Software & Data,Evening,Faisal Raza,2025-11-10,40000,0,40000,Paid,97.6,85.1,Completed,Certified,Referral
+CRV-RWP-1219,Fatima Awan,Linux RHCSA,Networking,Morning,Engr. Kamran Abbasi,2025-11-14,32000,5000,27000,Paid,77.3,87.0,Completed,Certified,Facebook/Instagram
+CRV-RWP-1212,Farhan Tariq,Python & Data Science,Software & Data,Morning,Dr. Amna Malik,2025-11-15,40000,2000,38000,Paid,96.3,69.5,Completed,Exam Scheduled,Referral
+CRV-RWP-1184,Zeeshan Raza,CCNA (200-301),Networking,Morning,Engr. Tariq Mehmood,2025-11-17,35000,2000,33000,Paid,76.3,78.7,Completed,Exam Scheduled,Referral
+CRV-RWP-1091,Sadia Malik,CCNP Enterprise,Networking,Morning,Engr. Tariq Mehmood,2025-11-19,55000,2000,53000,Paid,77.4,96.6,Completed,Certified,Referral
+CRV-RWP-1109,Saad Tariq,CCNP Enterprise,Networking,Weekend,Engr. Tariq Mehmood,2025-11-21,55000,0,55000,Paid,88.1,86.8,Completed,Exam Scheduled,Referral
+CRV-RWP-1086,Umer Tariq,MERN Stack Web Development,Software & Data,Evening,Hamza Kiyani,2025-11-26,42000,2000,40000,Paid,94.2,72.9,Completed,Certified,Facebook/Instagram
+CRV-RWP-1025,Fawad Qureshi,Python & Data Science,Software & Data,Evening,Faisal Raza,2025-11-27,40000,0,40000,Paid,88.5,92.5,Completed,Certified,Facebook/Instagram
+CRV-RWP-1081,Daniyal Malik,Python & Data Science,Software & Data,Evening,Faisal Raza,2025-11-29,40000,0,28000,Partial,47.2,28.2,Dropped,N/A,Facebook/Instagram
+CRV-RWP-1135,Umer Kiyani,DevOps Engineering (Docker & K8s),Cloud & DevOps,Weekend,Haris Awan,2025-12-06,60000,3500,56500,Paid,81.6,69.0,Completed,Certified,Facebook/Instagram
+CRV-RWP-1042,Laiba Mirza,CCNA (200-301),Networking,Evening,Engr. Tariq Mehmood,2025-12-09,35000,3500,31500,Paid,83.5,80.0,Completed,Certified,Website
+CRV-RWP-1144,Ali Abbasi,CCNA (200-301),Networking,Morning,Engr. Kamran Abbasi,2025-12-17,35000,0,35000,Paid,90.1,80.6,Completed,Exam Scheduled,Referral
+CRV-RWP-1136,Ayesha Awan,Linux RHCSA,Networking,Morning,Engr. Kamran Abbasi,2025-12-21,32000,3500,0,Pending,36.6,30.3,Dropped,N/A,University Seminar
+CRV-RWP-1011,Khadija Sheikh,SOC Analyst & Incident Response,Cyber Security,Morning,Syed Zeeshan Ali,2025-12-22,52000,0,52000,Paid,76.0,75.7,Completed,Certified,University Seminar
+CRV-RWP-1213,Saad Tariq,CCNP Enterprise,Networking,Evening,Engr. Tariq Mehmood,2025-12-24,55000,0,55000,Paid,79.5,78.6,Completed,Exam Scheduled,Website
+CRV-RWP-1185,Talha Mirza,MERN Stack Web Development,Software & Data,Evening,Faisal Raza,2025-12-26,42000,0,42000,Paid,77.5,79.3,Completed,Certified,Walk-in
+CRV-RWP-1017,Mahnoor Abbasi,MERN Stack Web Development,Software & Data,Morning,Hamza Kiyani,2026-01-02,42000,0,15500,Partial,86.2,93.4,Completed,Certified,University Seminar
+CRV-RWP-1120,Adnan Khan,AWS Solutions Architect,Cloud & DevOps,Morning,Bilal Satti,2026-01-11,45000,3500,41500,Paid,85.2,91.9,Completed,Certified,Facebook/Instagram
+CRV-RWP-1021,Zainab Javed,MERN Stack Web Development,Software & Data,Weekend,Hamza Kiyani,2026-01-13,42000,2000,40000,Paid,79.0,86.3,Completed,Certified,University Seminar
+CRV-RWP-1022,Fatima Ahmed,Python & Data Science,Software & Data,Morning,Dr. Amna Malik,2026-01-18,40000,0,40000,Paid,77.6,73.1,Completed,Certified,Walk-in
+CRV-RWP-1156,Khadija Raza,AWS Solutions Architect,Cloud & DevOps,Evening,Haris Awan,2026-01-21,45000,5000,40000,Paid,98.7,77.3,Completed,Exam Scheduled,Website
+CRV-RWP-1201,Nida Qureshi,CCNP Enterprise,Networking,Evening,Engr. Tariq Mehmood,2026-01-21,55000,0,55000,Paid,79.9,80.1,Completed,Exam Scheduled,Referral
+CRV-RWP-1192,Salman Javed,CCNP Enterprise,Networking,Morning,Engr. Tariq Mehmood,2026-01-22,55000,0,55000,Paid,89.2,79.7,Completed,Certified,Referral
+CRV-RWP-1058,Fawad Mirza,SOC Analyst & Incident Response,Cyber Security,Morning,Syed Zeeshan Ali,2026-01-24,52000,2000,0,Pending,32.5,30.5,Dropped,N/A,Facebook/Instagram
+CRV-RWP-1076,Ayesha Farooq,Python & Data Science,Software & Data,Evening,Faisal Raza,2026-01-26,40000,2000,38000,Paid,90.3,87.4,Completed,Exam Scheduled,Referral
+CRV-RWP-1083,Bilal Raja,SOC Analyst & Incident Response,Cyber Security,Evening,Syed Zeeshan Ali,2026-01-29,52000,3500,48500,Paid,88.5,97.3,Completed,Certified,Walk-in
+CRV-RWP-1050,Zainab Chaudhry,Linux RHCSA,Networking,Evening,Engr. Kamran Abbasi,2026-02-01,32000,2000,30000,Paid,94.2,68.1,Completed,Certified,Referral
+CRV-RWP-1100,Adnan Raja,CCNP Enterprise,Networking,Weekend,Engr. Tariq Mehmood,2026-02-02,55000,0,55000,Paid,96.0,89.6,Completed,Certified,Referral
+CRV-RWP-1048,Sadia Mehmood,Linux RHCSA,Networking,Morning,Engr. Kamran Abbasi,2026-02-03,32000,3500,28500,Paid,81.6,80.3,Completed,Certified,Walk-in
+CRV-RWP-1172,Mahnoor Kiyani,SOC Analyst & Incident Response,Cyber Security,Evening,Syed Zeeshan Ali,2026-02-03,52000,0,52000,Paid,81.9,92.1,Completed,Not Attempted,Referral
+CRV-RWP-1206,Saad Tariq,SOC Analyst & Incident Response,Cyber Security,Evening,Syed Zeeshan Ali,2026-02-04,52000,3500,48500,Paid,89.3,73.9,Completed,Certified,Walk-in
+CRV-RWP-1055,Ayesha Tariq,Cyber Security & Ethical Hacking,Cyber Security,Morning,Usama Qureshi,2026-02-05,48000,0,48000,Paid,94.2,72.4,Completed,Certified,Walk-in
+CRV-RWP-1024,Ammar Kiyani,SOC Analyst & Incident Response,Cyber Security,Evening,Syed Zeeshan Ali,2026-02-06,52000,5000,47000,Paid,85.7,74.1,Completed,Certified,Referral
+CRV-RWP-1078,Rizwan Sheikh,MERN Stack Web Development,Software & Data,Weekend,Hamza Kiyani,2026-02-09,42000,5000,0,Pending,40.3,53.7,Dropped,N/A,Website
+CRV-RWP-1197,Sana Raja,DevOps Engineering (Docker & K8s),Cloud & DevOps,Evening,Haris Awan,2026-02-12,60000,2000,23000,Partial,83.2,77.8,Completed,Certified,Walk-in
+CRV-RWP-1146,Fawad Farooq,Python & Data Science,Software & Data,Weekend,Dr. Amna Malik,2026-02-20,40000,2000,24000,Partial,82.8,74.5,Completed,Certified,Facebook/Instagram
+CRV-RWP-1188,Noman Awan,Python & Data Science,Software & Data,Morning,Dr. Amna Malik,2026-02-21,40000,3500,36500,Paid,89.0,84.5,Completed,Certified,Referral
+CRV-RWP-1038,Nida Chaudhry,AWS Solutions Architect,Cloud & DevOps,Morning,Haris Awan,2026-02-24,45000,0,45000,Paid,77.9,70.0,Completed,Certified,Facebook/Instagram
+CRV-RWP-1164,Daniyal Hashmi,SOC Analyst & Incident Response,Cyber Security,Morning,Syed Zeeshan Ali,2026-02-26,52000,0,35000,Partial,50.2,50.5,Dropped,N/A,Facebook/Instagram
+CRV-RWP-1019,Adnan Awan,Linux RHCSA,Networking,Morning,Engr. Kamran Abbasi,2026-03-01,32000,0,32000,Paid,77.4,75.3,Completed,Certified,Walk-in
+CRV-RWP-1032,Salman Farooq,DevOps Engineering (Docker & K8s),Cloud & DevOps,Evening,Haris Awan,2026-03-03,60000,0,60000,Paid,92.0,83.3,Completed,Certified,Referral
+CRV-RWP-1103,Umer Mehmood,CCNP Enterprise,Networking,Evening,Engr. Tariq Mehmood,2026-03-05,55000,3500,51500,Paid,77.7,80.2,Completed,Certified,Walk-in
+CRV-RWP-1132,Zainab Satti,SOC Analyst & Incident Response,Cyber Security,Morning,Syed Zeeshan Ali,2026-03-05,52000,2000,50000,Paid,89.6,84.2,Completed,Certified,Referral
+CRV-RWP-1159,Adnan Mirza,CCNA (200-301),Networking,Evening,Engr. Kamran Abbasi,2026-03-07,35000,2000,33000,Paid,93.2,84.1,Completed,Certified,Walk-in
+CRV-RWP-1094,Ibrahim Ahmed,Cyber Security & Ethical Hacking,Cyber Security,Evening,Usama Qureshi,2026-03-08,48000,5000,43000,Paid,79.3,86.7,Completed,Certified,Referral
+CRV-RWP-1218,Laiba Malik,MERN Stack Web Development,Software & Data,Morning,Faisal Raza,2026-03-08,42000,0,0,Pending,35.4,35.8,Dropped,N/A,Referral
+CRV-RWP-1045,Ali Qureshi,AWS Solutions Architect,Cloud & DevOps,Evening,Bilal Satti,2026-03-09,45000,2000,25000,Partial,63.0,31.5,Dropped,N/A,Website
+CRV-RWP-1064,Nida Raza,CCNA (200-301),Networking,Evening,Engr. Tariq Mehmood,2026-03-09,35000,2000,33000,Paid,98.8,95.1,Completed,Certified,Facebook/Instagram
+CRV-RWP-1062,Nida Awan,Linux RHCSA,Networking,Evening,Engr. Kamran Abbasi,2026-03-11,32000,0,32000,Paid,95.9,92.2,Completed,Certified,Website
+CRV-RWP-1179,Ibrahim Hashmi,CCNA (200-301),Networking,Weekend,Engr. Tariq Mehmood,2026-03-11,35000,0,35000,Paid,94.9,92.1,Completed,Not Attempted,Facebook/Instagram
+CRV-RWP-1216,Talha Bhatti,CCNP Enterprise,Networking,Weekend,Engr. Tariq Mehmood,2026-03-12,55000,0,55000,Paid,84.4,87.5,Completed,Exam Scheduled,University Seminar
+CRV-RWP-1121,Mahnoor Awan,DevOps Engineering (Docker & K8s),Cloud & DevOps,Weekend,Haris Awan,2026-03-19,60000,0,60000,Paid,85.2,79.5,Completed,Not Attempted,Facebook/Instagram
+CRV-RWP-1195,Hira Chaudhry,MERN Stack Web Development,Software & Data,Evening,Faisal Raza,2026-03-19,42000,2000,40000,Paid,44.2,31.1,Dropped,N/A,Referral
+CRV-RWP-1003,Salman Satti,Cyber Security & Ethical Hacking,Cyber Security,Weekend,Syed Zeeshan Ali,2026-03-22,48000,0,48000,Paid,83.9,73.7,Completed,Certified,Walk-in
+CRV-RWP-1041,Daniyal Satti,Linux RHCSA,Networking,Morning,Engr. Kamran Abbasi,2026-03-22,32000,2000,30000,Paid,95.3,95.3,Completed,Not Attempted,Walk-in
+CRV-RWP-1105,Umer Khan,Python & Data Science,Software & Data,Weekend,Dr. Amna Malik,2026-03-25,40000,5000,35000,Paid,76.9,88.4,Completed,Not Attempted,Walk-in
+CRV-RWP-1051,Khadija Mirza,DevOps Engineering (Docker & K8s),Cloud & DevOps,Evening,Haris Awan,2026-03-26,60000,0,60000,Paid,92.2,73.9,Completed,Certified,Facebook/Instagram
+CRV-RWP-1074,Hamza Mehmood,AWS Solutions Architect,Cloud & DevOps,Morning,Bilal Satti,2026-03-26,45000,5000,30000,Partial,91.9,80.1,Completed,Certified,Website
+CRV-RWP-1220,Hamza Tariq,CCNA (200-301),Networking,Evening,Engr. Tariq Mehmood,2026-03-27,35000,0,35000,Paid,79.8,69.2,Completed,Exam Scheduled,Facebook/Instagram
+CRV-RWP-1101,Fatima Sheikh,CCNP Enterprise,Networking,Weekend,Engr. Tariq Mehmood,2026-03-28,55000,0,25000,Partial,35.2,28.4,Dropped,N/A,Facebook/Instagram
+CRV-RWP-1117,Talha Tariq,AWS Solutions Architect,Cloud & DevOps,Morning,Haris Awan,2026-03-30,45000,0,45000,Paid,78.0,97.2,Completed,Certified,Walk-in
+CRV-RWP-1049,Usman Bhatti,DevOps Engineering (Docker & K8s),Cloud & DevOps,Evening,Haris Awan,2026-03-31,60000,3500,56500,Paid,92.1,74.1,Completed,Certified,University Seminar
+CRV-RWP-1170,Noman Awan,Linux RHCSA,Networking,Evening,Engr. Kamran Abbasi,2026-04-02,32000,0,32000,Paid,86.7,91.5,Completed,Exam Scheduled,Referral
+CRV-RWP-1155,Ibrahim Kiyani,AWS Solutions Architect,Cloud & DevOps,Morning,Bilal Satti,2026-04-03,45000,2000,43000,Paid,83.1,78.4,Completed,Certified,Website
+CRV-RWP-1210,Saad Awan,Cyber Security & Ethical Hacking,Cyber Security,Morning,Usama Qureshi,2026-04-03,48000,0,48000,Paid,79.8,78.1,Completed,Certified,Referral
+CRV-RWP-1157,Ammar Chaudhry,CCNP Enterprise,Networking,Evening,Engr. Tariq Mehmood,2026-04-04,55000,0,55000,Paid,88.6,81.7,Completed,Certified,Facebook/Instagram
+CRV-RWP-1005,Daniyal Raza,Linux RHCSA,Networking,Evening,Engr. Kamran Abbasi,2026-04-05,32000,0,32000,Paid,92.1,87.6,Completed,Certified,Referral
+CRV-RWP-1125,Bilal Tariq,CCNP Enterprise,Networking,Evening,Engr. Tariq Mehmood,2026-04-06,55000,0,55000,Paid,35.4,39.8,Dropped,N/A,Walk-in
+CRV-RWP-1202,Ali Mirza,CCNP Enterprise,Networking,Evening,Engr. Tariq Mehmood,2026-04-06,55000,0,55000,Paid,86.2,72.2,Completed,Certified,Referral
+CRV-RWP-1207,Zainab Siddiqui,MERN Stack Web Development,Software & Data,Evening,Hamza Kiyani,2026-04-07,42000,0,42000,Paid,96.0,93.0,Completed,Certified,University Seminar
+CRV-RWP-1118,Usman Siddiqui,Python & Data Science,Software & Data,Evening,Dr. Amna Malik,2026-04-10,40000,0,40000,Paid,83.9,89.2,Completed,Certified,Referral
+CRV-RWP-1098,Ali Ahmed,Python & Data Science,Software & Data,Morning,Faisal Raza,2026-04-13,40000,0,40000,Paid,91.4,76.7,Completed,Certified,Referral
+CRV-RWP-1073,Sana Qureshi,Cyber Security & Ethical Hacking,Cyber Security,Evening,Syed Zeeshan Ali,2026-04-14,48000,2000,46000,Paid,79.3,80.2,Completed,Certified,Facebook/Instagram
+CRV-RWP-1214,Zainab Raza,Cyber Security & Ethical Hacking,Cyber Security,Evening,Syed Zeeshan Ali,2026-04-15,48000,0,48000,Paid,81.7,86.3,Completed,Certified,Referral
+CRV-RWP-1009,Ali Tariq,Cyber Security & Ethical Hacking,Cyber Security,Evening,Usama Qureshi,2026-04-16,48000,0,17000,Partial,64.0,53.4,Dropped,N/A,Referral
+CRV-RWP-1040,Maryam Bhatti,CCNA (200-301),Networking,Morning,Engr. Kamran Abbasi,2026-04-18,35000,3500,18500,Partial,56.2,43.0,Dropped,N/A,Facebook/Instagram
+CRV-RWP-1137,Adnan Bhatti,AWS Solutions Architect,Cloud & DevOps,Morning,Haris Awan,2026-04-20,45000,0,45000,Paid,42.4,26.7,Dropped,N/A,Walk-in
+CRV-RWP-1097,Ali Awan,Python & Data Science,Software & Data,Morning,Faisal Raza,2026-04-21,40000,5000,35000,Paid,97.7,90.3,Completed,Exam Scheduled,Facebook/Instagram
+CRV-RWP-1070,Fatima Bhatti,AWS Solutions Architect,Cloud & DevOps,Evening,Haris Awan,2026-04-22,45000,2000,43000,Paid,95.8,77.5,Completed,Certified,Referral
+CRV-RWP-1088,Khadija Mehmood,CCNA (200-301),Networking,Weekend,Engr. Tariq Mehmood,2026-04-24,35000,0,35000,Paid,86.2,94.7,Completed,Certified,Facebook/Instagram
+CRV-RWP-1124,Farhan Satti,CCNA (200-301),Networking,Evening,Engr. Tariq Mehmood,2026-04-26,35000,0,35000,Paid,97.9,69.7,Completed,Certified,Website
+CRV-RWP-1166,Waqas Siddiqui,MERN Stack Web Development,Software & Data,Evening,Hamza Kiyani,2026-04-28,42000,0,42000,Paid,86.9,93.0,Completed,Certified,Referral
+CRV-RWP-1175,Sadia Bhatti,CCNA (200-301),Networking,Evening,Engr. Tariq Mehmood,2026-04-29,35000,0,35000,Paid,98.5,65.6,Completed,Exam Scheduled,Referral
+CRV-RWP-1193,Umer Raja,CCNA (200-301),Networking,Morning,Engr. Kamran Abbasi,2026-05-01,35000,5000,30000,Paid,92.8,76.5,Completed,Certified,Website
+CRV-RWP-1108,Maryam Kiyani,Cyber Security & Ethical Hacking,Cyber Security,Evening,Syed Zeeshan Ali,2026-05-05,48000,0,48000,Paid,97.9,76.3,Completed,Exam Scheduled,Facebook/Instagram
+CRV-RWP-1008,Talha Hashmi,MERN Stack Web Development,Software & Data,Evening,Hamza Kiyani,2026-05-08,42000,3500,38500,Paid,98.9,81.8,Completed,Certified,Facebook/Instagram
+CRV-RWP-1196,Farhan Siddiqui,CCNA (200-301),Networking,Evening,Engr. Tariq Mehmood,2026-05-08,35000,0,35000,Paid,93.3,91.7,Completed,Certified,Facebook/Instagram
+CRV-RWP-1208,Waqas Malik,MERN Stack Web Development,Software & Data,Morning,Hamza Kiyani,2026-05-08,42000,3500,38500,Paid,82.5,83.1,Completed,Certified,Website
+CRV-RWP-1138,Sadia Awan,MERN Stack Web Development,Software & Data,Weekend,Faisal Raza,2026-05-09,42000,0,42000,Paid,85.3,66.5,Completed,Certified,Walk-in
+CRV-RWP-1054,Nida Raza,CCNA (200-301),Networking,Evening,Engr. Kamran Abbasi,2026-05-14,35000,0,13000,Partial,60.2,28.8,Dropped,N/A,Walk-in
+CRV-RWP-1069,Bilal Tariq,MERN Stack Web Development,Software & Data,Weekend,Hamza Kiyani,2026-05-14,42000,0,42000,Paid,35.0,53.7,Dropped,N/A,University Seminar
+CRV-RWP-1139,Rizwan Hashmi,AWS Solutions Architect,Cloud & DevOps,Morning,Bilal Satti,2026-05-19,45000,3500,21000,Partial,91.6,68.9,Completed,Not Attempted,Website
+CRV-RWP-1010,Ibrahim Kiyani,CCNP Enterprise,Networking,Evening,Engr. Tariq Mehmood,2026-05-21,55000,0,55000,Paid,98.4,90.1,Completed,Certified,Facebook/Instagram
+CRV-RWP-1090,Ammar Javed,Python & Data Science,Software & Data,Morning,Dr. Amna Malik,2026-05-21,40000,0,40000,Paid,83.2,73.4,Completed,Not Attempted,Referral
+CRV-RWP-1095,Usman Malik,MERN Stack Web Development,Software & Data,Morning,Faisal Raza,2026-05-21,42000,0,42000,Paid,93.9,83.7,Completed,Certified,Facebook/Instagram
+CRV-RWP-1047,Nida Raza,Linux RHCSA,Networking,Evening,Engr. Kamran Abbasi,2026-05-24,32000,2000,30000,Paid,98.2,73.9,Completed,Exam Scheduled,Walk-in
+CRV-RWP-1209,Salman Khan,CCNA (200-301),Networking,Evening,Engr. Tariq Mehmood,2026-05-24,35000,0,35000,Paid,46.0,57.7,Dropped,N/A,Walk-in
+CRV-RWP-1039,Ammar Malik,Linux RHCSA,Networking,Morning,Engr. Kamran Abbasi,2026-05-27,32000,0,32000,Paid,96.8,84.3,Completed,Exam Scheduled,Website
+CRV-RWP-1160,Fatima Hashmi,CCNA (200-301),Networking,Weekend,Engr. Tariq Mehmood,2026-05-30,35000,0,35000,Paid,93.6,97.3,Completed,Certified,Walk-in
+CRV-RWP-1044,Talha Abbasi,CCNA (200-301),Networking,Morning,Engr. Tariq Mehmood,2026-05-31,35000,2000,33000,Paid,92.1,90.3,Completed,Certified,Referral
+CRV-RWP-1087,Ayesha Tariq,Linux RHCSA,Networking,Evening,Engr. Kamran Abbasi,2026-06-01,32000,0,32000,Paid,86.4,72.3,Completed,Certified,Referral
+CRV-RWP-1145,Saad Sheikh,SOC Analyst & Incident Response,Cyber Security,Weekend,Syed Zeeshan Ali,2026-06-02,52000,0,52000,Paid,97.0,76.3,Completed,Certified,Referral
+CRV-RWP-1211,Daniyal Javed,CCNP Enterprise,Networking,Morning,Engr. Tariq Mehmood,2026-06-02,55000,0,55000,Paid,86.2,65.3,Completed,Certified,Facebook/Instagram
+CRV-RWP-1018,Hamza Malik,SOC Analyst & Incident Response,Cyber Security,Morning,Syed Zeeshan Ali,2026-06-04,52000,0,52000,Paid,84.7,97.5,Completed,Certified,Website
+CRV-RWP-1065,Umer Bhatti,AWS Solutions Architect,Cloud & DevOps,Morning,Haris Awan,2026-06-05,45000,5000,40000,Paid,84.8,95.4,Completed,Certified,Website
+CRV-RWP-1015,Salman Malik,MERN Stack Web Development,Software & Data,Morning,Faisal Raza,2026-06-06,42000,0,28500,Partial,89.1,80.6,Completed,Exam Scheduled,Facebook/Instagram
+CRV-RWP-1200,Noman Mehmood,CCNA (200-301),Networking,Weekend,Engr. Kamran Abbasi,2026-06-06,35000,0,18000,Partial,87.6,81.3,Completed,Exam Scheduled,Website
+CRV-RWP-1199,Zeeshan Farooq,Cyber Security & Ethical Hacking,Cyber Security,Evening,Usama Qureshi,2026-06-07,48000,2000,46000,Paid,99.0,83.3,Completed,Certified,Facebook/Instagram
+CRV-RWP-1061,Kamran Satti,Cyber Security & Ethical Hacking,Cyber Security,Evening,Usama Qureshi,2026-06-09,48000,5000,43000,Paid,83.4,68.5,Completed,Certified,Walk-in
+CRV-RWP-1129,Daniyal Raza,SOC Analyst & Incident Response,Cyber Security,Morning,Syed Zeeshan Ali,2026-06-10,52000,0,52000,Paid,94.5,83.2,Completed,Certified,Facebook/Instagram
+CRV-RWP-1186,Fatima Raja,AWS Solutions Architect,Cloud & DevOps,Evening,Bilal Satti,2026-06-11,45000,2000,43000,Paid,83.0,96.3,Completed,Certified,Referral
+CRV-RWP-1066,Fatima Satti,Linux RHCSA,Networking,Weekend,Engr. Kamran Abbasi,2026-06-17,32000,0,32000,Paid,95.3,84.1,Completed,Certified,Website
+CRV-RWP-1140,Salman Hashmi,DevOps Engineering (Docker & K8s),Cloud & DevOps,Morning,Haris Awan,2026-06-18,60000,0,60000,Paid,92.4,91.5,Completed,Certified,Facebook/Instagram
+CRV-RWP-1215,Areeba Ahmed,AWS Solutions Architect,Cloud & DevOps,Evening,Bilal Satti,2026-06-18,45000,0,45000,Paid,94.0,91.2,Completed,Certified,Walk-in
+CRV-RWP-1113,Ali Awan,CCNP Enterprise,Networking,Morning,Engr. Tariq Mehmood,2026-06-20,55000,0,20000,Partial,81.1,79.9,Completed,Certified,Facebook/Instagram
+CRV-RWP-1205,Noman Awan,AWS Solutions Architect,Cloud & DevOps,Weekend,Haris Awan,2026-06-21,45000,5000,40000,Paid,98.1,90.9,Completed,Not Attempted,University Seminar
+CRV-RWP-1122,Sana Bhatti,Python & Data Science,Software & Data,Weekend,Faisal Raza,2026-06-23,40000,0,40000,Paid,85.9,97.8,Completed,Certified,Facebook/Instagram
+CRV-RWP-1131,Sana Tariq,Linux RHCSA,Networking,Weekend,Engr. Kamran Abbasi,2026-06-23,32000,0,32000,Paid,92.3,76.4,Completed,Not Attempted,Website
+CRV-RWP-1149,Saad Raza,SOC Analyst & Incident Response,Cyber Security,Morning,Syed Zeeshan Ali,2026-06-29,52000,0,52000,Paid,83.6,80.6,Completed,Exam Scheduled,Facebook/Instagram
+CRV-RWP-1013,Hira Satti,MERN Stack Web Development,Software & Data,Weekend,Hamza Kiyani,2026-07-04,42000,3500,38500,Paid,85.2,87.2,Completed,Certified,Website
+CRV-RWP-1037,Noman Mehmood,MERN Stack Web Development,Software & Data,Weekend,Hamza Kiyani,2026-07-08,42000,0,42000,Paid,86.4,89.8,Completed,Exam Scheduled,Facebook/Instagram
+CRV-RWP-1128,Kamran Malik,DevOps Engineering (Docker & K8s),Cloud & DevOps,Evening,Haris Awan,2026-07-09,60000,0,60000,Paid,92.4,95.6,Completed,Certified,Website
+CRV-RWP-1023,Khadija Farooq,MERN Stack Web Development,Software & Data,Evening,Faisal Raza,2026-07-11,42000,0,24000,Partial,79.1,68.8,Completed,Certified,Facebook/Instagram
+CRV-RWP-1104,Areeba Malik,CCNP Enterprise,Networking,Evening,Engr. Tariq Mehmood,2026-07-11,55000,5000,50000,Paid,96.9,83.9,Completed,Certified,Referral
+CRV-RWP-1167,Adnan Khan,MERN Stack Web Development,Software & Data,Weekend,Hamza Kiyani,2026-07-13,42000,0,42000,Paid,83.6,67.6,Completed,Certified,Walk-in
+CRV-RWP-1093,Rizwan Raza,AWS Solutions Architect,Cloud & DevOps,Weekend,Bilal Satti,2026-07-15,45000,5000,40000,Paid,90.8,65.9,Completed,Not Attempted,Website
+CRV-RWP-1102,Umer Malik,Cyber Security & Ethical Hacking,Cyber Security,Evening,Usama Qureshi,2026-07-16,48000,3500,31000,Partial,89.0,86.0,Completed,Certified,Referral
+CRV-RWP-1171,Noman Abbasi,DevOps Engineering (Docker & K8s),Cloud & DevOps,Morning,Haris Awan,2026-07-16,60000,3500,56500,Paid,88.7,84.3,Completed,Exam Scheduled,Facebook/Instagram
+CRV-RWP-1046,Talha Raza,AWS Solutions Architect,Cloud & DevOps,Evening,Bilal Satti,2026-07-17,45000,3500,41500,Paid,84.5,81.7,Completed,Certified,Website
+CRV-RWP-1007,Laiba Satti,CCNP Enterprise,Networking,Weekend,Engr. Tariq Mehmood,2026-07-18,55000,3500,51500,Paid,85.1,95.2,Completed,Certified,Facebook/Instagram
+CRV-RWP-1060,Fawad Ahmed,CCNP Enterprise,Networking,Weekend,Engr. Tariq Mehmood,2026-07-22,55000,2000,53000,Paid,94.9,84.0,Completed,Exam Scheduled,Facebook/Instagram
+CRV-RWP-1099,Farhan Ahmed,Python & Data Science,Software & Data,Weekend,Dr. Amna Malik,2026-07-22,40000,0,40000,Paid,82.7,78.4,Completed,Not Attempted,Facebook/Instagram
+CRV-RWP-1130,Khadija Siddiqui,Python & Data Science,Software & Data,Evening,Faisal Raza,2026-07-22,40000,0,19500,Partial,45.7,47.4,Dropped,N/A,Website
+CRV-RWP-1142,Usman Raja,DevOps Engineering (Docker & K8s),Cloud & DevOps,Weekend,Haris Awan,2026-07-26,60000,0,60000,Paid,90.5,84.7,Completed,Certified,Referral
+CRV-RWP-1182,Waqas Hashmi,Linux RHCSA,Networking,Morning,Engr. Kamran Abbasi,2026-07-27,32000,2000,30000,Paid,94.4,88.5,Completed,Certified,Facebook/Instagram
+CRV-RWP-1198,Adnan Farooq,Cyber Security & Ethical Hacking,Cyber Security,Weekend,Usama Qureshi,2026-07-30,48000,0,48000,Paid,83.0,71.0,Completed,Exam Scheduled,Walk-in
+CRV-RWP-1057,Fatima Qureshi,CCNA (200-301),Networking,Evening,Engr. Kamran Abbasi,2026-08-01,35000,0,35000,Paid,82.5,93.4,Completed,Certified,Facebook/Instagram
+CRV-RWP-1030,Ali Satti,Cyber Security & Ethical Hacking,Cyber Security,Morning,Usama Qureshi,2026-08-02,48000,0,48000,Paid,86.2,76.9,Active,In Progress,Walk-in
+CRV-RWP-1089,Saad Satti,MERN Stack Web Development,Software & Data,Morning,Hamza Kiyani,2026-08-02,42000,0,29000,Partial,71.0,84.0,Active,In Progress,Referral
+CRV-RWP-1190,Umer Javed,Linux RHCSA,Networking,Evening,Engr. Kamran Abbasi,2026-08-03,32000,0,32000,Paid,97.2,87.8,Completed,Certified,Website
+CRV-RWP-1092,Zeeshan Raja,Linux RHCSA,Networking,Weekend,Engr. Kamran Abbasi,2026-08-04,32000,0,32000,Paid,79.6,80.9,Completed,Exam Scheduled,Walk-in
+CRV-RWP-1123,Hassan Malik,DevOps Engineering (Docker & K8s),Cloud & DevOps,Morning,Haris Awan,2026-08-05,60000,2000,58000,Paid,86.3,89.0,Completed,Not Attempted,Referral
+CRV-RWP-1168,Mahnoor Khan,AWS Solutions Architect,Cloud & DevOps,Evening,Haris Awan,2026-08-05,45000,0,45000,Paid,89.5,87.2,Completed,Certified,Facebook/Instagram
+CRV-RWP-1127,Ali Satti,AWS Solutions Architect,Cloud & DevOps,Morning,Haris Awan,2026-08-10,45000,0,45000,Paid,71.7,89.6,Active,In Progress,Walk-in
+CRV-RWP-1181,Farhan Chaudhry,CCNP Enterprise,Networking,Evening,Engr. Tariq Mehmood,2026-08-11,55000,5000,50000,Paid,76.7,74.0,Completed,Not Attempted,Walk-in
+CRV-RWP-1141,Saad Kiyani,DevOps Engineering (Docker & K8s),Cloud & DevOps,Morning,Haris Awan,2026-08-12,60000,2000,58000,Paid,95.1,82.6,Completed,Exam Scheduled,Facebook/Instagram
+CRV-RWP-1004,Ali Siddiqui,CCNP Enterprise,Networking,Weekend,Engr. Tariq Mehmood,2026-08-13,55000,3500,51500,Paid,77.6,86.8,Completed,Exam Scheduled,University Seminar
+CRV-RWP-1176,Sana Raza,CCNP Enterprise,Networking,Morning,Engr. Tariq Mehmood,2026-08-14,55000,0,55000,Paid,79.9,71.8,Active,In Progress,Walk-in
+CRV-RWP-1063,Adnan Javed,CCNA (200-301),Networking,Evening,Engr. Tariq Mehmood,2026-08-15,35000,3500,22500,Partial,74.1,78.3,Active,In Progress,Walk-in
+CRV-RWP-1035,Sadia Farooq,CCNP Enterprise,Networking,Morning,Engr. Tariq Mehmood,2026-08-19,55000,2000,53000,Paid,80.0,63.5,Active,In Progress,Referral
+CRV-RWP-1174,Fatima Khan,CCNA (200-301),Networking,Morning,Engr. Kamran Abbasi,2026-08-19,35000,0,35000,Paid,83.2,71.8,Active,In Progress,Referral
+CRV-RWP-1034,Sadia Qureshi,CCNP Enterprise,Networking,Evening,Engr. Tariq Mehmood,2026-08-21,55000,2000,21500,Partial,81.4,75.2,Completed,Exam Scheduled,Facebook/Instagram
+CRV-RWP-1080,Ali Mehmood,DevOps Engineering (Docker & K8s),Cloud & DevOps,Evening,Haris Awan,2026-08-23,60000,5000,55000,Paid,76.6,94.2,Completed,Certified,Website
+CRV-RWP-1006,Talha Qureshi,Python & Data Science,Software & Data,Morning,Faisal Raza,2026-08-24,40000,2000,38000,Paid,93.7,66.8,Completed,Exam Scheduled,Website
+CRV-RWP-1116,Talha Awan,CCNP Enterprise,Networking,Morning,Engr. Tariq Mehmood,2026-08-24,55000,3500,51500,Paid,95.2,80.1,Active,In Progress,Facebook/Instagram
+CRV-RWP-1084,Mahnoor Raza,Python & Data Science,Software & Data,Evening,Dr. Amna Malik,2026-08-25,40000,2000,38000,Paid,41.7,57.6,Dropped,N/A,Website
+CRV-RWP-1133,Salman Mirza,CCNA (200-301),Networking,Morning,Engr. Tariq Mehmood,2026-08-25,35000,3500,31500,Paid,89.2,85.4,Completed,Certified,Website
+CRV-RWP-1152,Hamza Awan,CCNP Enterprise,Networking,Morning,Engr. Tariq Mehmood,2026-08-25,55000,0,0,Pending,93.5,75.3,Active,In Progress,Facebook/Instagram
+CRV-RWP-1126,Kamran Malik,Cyber Security & Ethical Hacking,Cyber Security,Morning,Usama Qureshi,2026-08-29,48000,0,48000,Paid,36.5,42.1,Dropped,N/A,Website
+CRV-RWP-1177,Talha Chaudhry,AWS Solutions Architect,Cloud & DevOps,Evening,Bilal Satti,2026-08-29,45000,3500,41500,Paid,88.7,66.9,Completed,Certified,Facebook/Instagram
+CRV-RWP-1187,Salman Mehmood,DevOps Engineering (Docker & K8s),Cloud & DevOps,Weekend,Haris Awan,2026-08-30,60000,5000,55000,Paid,97.8,71.6,Completed,Certified,University Seminar
+CRV-RWP-1148,Bilal Awan,CCNP Enterprise,Networking,Weekend,Engr. Tariq Mehmood,2026-09-01,55000,0,55000,Paid,84.2,92.5,Active,In Progress,Referral
+CRV-RWP-1191,Rizwan Hashmi,CCNP Enterprise,Networking,Evening,Engr. Tariq Mehmood,2026-09-02,55000,2000,53000,Paid,89.0,86.3,Completed,Certified,University Seminar
+CRV-RWP-1096,Hira Farooq,CCNA (200-301),Networking,Morning,Engr. Tariq Mehmood,2026-09-04,35000,0,35000,Paid,74.5,77.0,Active,In Progress,Walk-in
+CRV-RWP-1161,Maryam Mehmood,Linux RHCSA,Networking,Morning,Engr. Kamran Abbasi,2026-09-04,32000,3500,28500,Paid,78.7,97.8,Completed,Certified,Facebook/Instagram
+CRV-RWP-1107,Areeba Satti,Cyber Security & Ethical Hacking,Cyber Security,Morning,Usama Qureshi,2026-09-05,48000,0,35000,Partial,92.1,77.9,Completed,Certified,Facebook/Instagram
+CRV-RWP-1154,Laiba Javed,MERN Stack Web Development,Software & Data,Morning,Hamza Kiyani,2026-09-08,42000,0,21000,Partial,62.8,25.2,Dropped,N/A,Walk-in
+CRV-RWP-1147,Waqas Hashmi,AWS Solutions Architect,Cloud & DevOps,Morning,Haris Awan,2026-09-12,45000,0,45000,Paid,78.4,86.6,Active,In Progress,Facebook/Instagram
+CRV-RWP-1071,Nida Hashmi,CCNA (200-301),Networking,Morning,Engr. Tariq Mehmood,2026-09-16,35000,5000,0,Pending,45.2,28.2,Dropped,N/A,Referral
+CRV-RWP-1134,Areeba Awan,Python & Data Science,Software & Data,Weekend,Dr. Amna Malik,2026-09-16,40000,0,21500,Partial,72.7,73.4,Active,In Progress,Walk-in
+CRV-RWP-1189,Usman Mehmood,SOC Analyst & Incident Response,Cyber Security,Evening,Syed Zeeshan Ali,2026-09-20,52000,0,24500,Partial,88.2,63.1,Active,In Progress,Facebook/Instagram
+CRV-RWP-1036,Hassan Javed,SOC Analyst & Incident Response,Cyber Security,Weekend,Syed Zeeshan Ali,2026-09-22,52000,0,52000,Paid,95.5,80.1,Completed,Exam Scheduled,Referral
+CRV-RWP-1194,Sadia Raja,Python & Data Science,Software & Data,Evening,Dr. Amna Malik,2026-09-22,40000,0,40000,Paid,92.3,65.7,Completed,Certified,Facebook/Instagram
+CRV-RWP-1059,Areeba Mehmood,CCNP Enterprise,Networking,Evening,Engr. Tariq Mehmood,2026-09-24,55000,0,55000,Paid,86.1,84.7,Completed,Not Attempted,Referral
+CRV-RWP-1075,Hassan Chaudhry,Linux RHCSA,Networking,Evening,Engr. Kamran Abbasi,2026-09-24,32000,0,20000,Partial,39.6,43.7,Dropped,N/A,Referral
+CRV-RWP-1002,Daniyal Sheikh,CCNA (200-301),Networking,Evening,Engr. Tariq Mehmood,2026-09-25,35000,0,35000,Paid,94.6,65.2,Completed,Exam Scheduled,Referral
+CRV-RWP-1068,Daniyal Javed,CCNA (200-301),Networking,Evening,Engr. Kamran Abbasi,2026-09-27,35000,5000,0,Pending,91.8,82.1,Active,In Progress,Facebook/Instagram
+CRV-RWP-1153,Ali Kiyani,Cyber Security & Ethical Hacking,Cyber Security,Evening,Usama Qureshi,2026-10-03,48000,0,20000,Partial,85.0,86.0,Active,In Progress,Website
+CRV-RWP-1158,Noman Sheikh,Python & Data Science,Software & Data,Evening,Dr. Amna Malik,2026-10-03,40000,2000,38000,Paid,92.3,74.8,Active,In Progress,Walk-in
+CRV-RWP-1162,Daniyal Ahmed,CCNA (200-301),Networking,Evening,Engr. Kamran Abbasi,2026-10-04,35000,0,16000,Partial,75.4,70.8,Active,In Progress,University Seminar
+CRV-RWP-1173,Nida Mehmood,Cyber Security & Ethical Hacking,Cyber Security,Morning,Usama Qureshi,2026-10-04,48000,0,27000,Partial,97.7,93.4,Active,In Progress,Website
+CRV-RWP-1143,Daniyal Khan,Python & Data Science,Software & Data,Evening,Dr. Amna Malik,2026-10-05,40000,2000,38000,Paid,88.4,59.2,Active,In Progress,University Seminar
+CRV-RWP-1079,Adnan Malik,Cyber Security & Ethical Hacking,Cyber Security,Weekend,Syed Zeeshan Ali,2026-10-06,48000,2000,23500,Partial,84.7,61.3,Active,In Progress,Facebook/Instagram
+CRV-RWP-1082,Adnan Raja,MERN Stack Web Development,Software & Data,Evening,Hamza Kiyani,2026-10-08,42000,0,42000,Paid,82.7,73.1,Active,In Progress,University Seminar
+CRV-RWP-1016,Hassan Javed,DevOps Engineering (Docker & K8s),Cloud & DevOps,Morning,Haris Awan,2026-10-09,60000,0,40000,Partial,69.8,84.9,Active,In Progress,Facebook/Instagram
+CRV-RWP-1001,Ali Ahmed,AWS Solutions Architect,Cloud & DevOps,Morning,Bilal Satti,2026-10-13,45000,0,45000,Paid,85.7,59.2,Active,In Progress,Facebook/Instagram
+CRV-RWP-1052,Mahnoor Kiyani,CCNP Enterprise,Networking,Morning,Engr. Tariq Mehmood,2026-10-14,55000,0,0,Pending,83.7,68.5,Active,In Progress,Facebook/Instagram
+CRV-RWP-1180,Talha Mirza,Linux RHCSA,Networking,Morning,Engr. Kamran Abbasi,2026-10-14,32000,0,0,Pending,47.5,57.2,Dropped,N/A,Facebook/Instagram
+CRV-RWP-1169,Salman Awan,CCNA (200-301),Networking,Weekend,Engr. Tariq Mehmood,2026-10-15,35000,0,15000,Partial,38.5,44.9,Dropped,N/A,Website
+CRV-RWP-1043,Ibrahim Javed,AWS Solutions Architect,Cloud & DevOps,Evening,Bilal Satti,2026-10-19,45000,0,27500,Partial,52.8,50.8,Dropped,N/A,Referral
+CRV-RWP-1150,Hira Javed,Python & Data Science,Software & Data,Evening,Faisal Raza,2026-10-23,40000,5000,20500,Partial,95.2,61.3,Active,In Progress,Walk-in
+CRV-RWP-1067,Kamran Hashmi,Python & Data Science,Software & Data,Morning,Faisal Raza,2026-10-26,40000,0,40000,Paid,73.7,83.8,Active,In Progress,Walk-in
+CRV-RWP-1110,Maryam Tariq,Cyber Security & Ethical Hacking,Cyber Security,Weekend,Syed Zeeshan Ali,2026-10-30,48000,2000,29500,Partial,69.3,71.5,Active,In Progress,University Seminar
+CRV-RWP-1106,Hira Raja,DevOps Engineering (Docker & K8s),Cloud & DevOps,Morning,Haris Awan,2026-11-01,60000,0,23500,Partial,87.4,60.4,Active,In Progress,Referral
+CRV-RWP-1204,Waqas Farooq,Linux RHCSA,Networking,Evening,Engr. Kamran Abbasi,2026-11-06,32000,0,32000,Paid,78.5,68.4,Active,In Progress,Walk-in
+CRV-RWP-1026,Saad Khan,AWS Solutions Architect,Cloud & DevOps,Weekend,Haris Awan,2026-11-12,45000,5000,40000,Paid,88.5,82.7,Active,In Progress,Walk-in
+CRV-RWP-1027,Zeeshan Farooq,Cyber Security & Ethical Hacking,Cyber Security,Weekend,Syed Zeeshan Ali,2026-11-14,48000,3500,44500,Paid,90.1,70.3,Active,In Progress,University Seminar
+CRV-RWP-1031,Mahnoor Satti,CCNA (200-301),Networking,Morning,Engr. Kamran Abbasi,2026-11-17,35000,0,13000,Partial,88.1,71.5,Active,In Progress,Referral
+CRV-RWP-1111,Areeba Mehmood,SOC Analyst & Incident Response,Cyber Security,Morning,Syed Zeeshan Ali,2026-11-19,52000,3500,48500,Paid,88.3,79.1,Active,In Progress,Walk-in
+CRV-RWP-1085,Ammar Malik,MERN Stack Web Development,Software & Data,Evening,Faisal Raza,2026-11-21,42000,3500,38500,Paid,95.0,58.1,Active,In Progress,Website
+CRV-RWP-1119,Salman Tariq,CCNA (200-301),Networking,Evening,Engr. Kamran Abbasi,2026-11-21,35000,2000,14000,Partial,97.4,75.7,Active,In Progress,Facebook/Instagram
+CRV-RWP-1112,Areeba Siddiqui,MERN Stack Web Development,Software & Data,Weekend,Hamza Kiyani,2026-11-23,42000,0,21000,Partial,69.6,75.8,Active,In Progress,University Seminar
+CRV-RWP-1203,Talha Awan,CCNA (200-301),Networking,Morning,Engr. Kamran Abbasi,2026-11-23,35000,0,35000,Paid,92.4,65.8,Active,In Progress,Referral
